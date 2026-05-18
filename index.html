@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>6°A</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#050505;
+font-family:'Poppins',sans-serif;
+color:white;
+overflow-x:hidden;
+position:relative;
+}
+
+/* FUNDO */
+
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background-image:
+radial-gradient(circle, rgba(255,0,0,0.9) 1px, transparent 1px);
+background-size:35px 35px;
+opacity:0.15;
+animation:particles 18s linear infinite;
+z-index:-1;
+}
+
+@keyframes particles{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(35px);
+}
+
+}
+
+/* HEADER */
+
+header{
+width:100%;
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+left:0;
+z-index:999;
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,0.35);
+border-bottom:1px solid rgba(255,0,0,0.12);
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+letter-spacing:2px;
+}
+
+.logo span{
+color:#ff2b2b;
+text-shadow:0 0 20px red;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:15px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff2b2b;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:140px 8%;
+text-align:center;
+}
+
+.hero-content{
+max-width:850px;
+}
+
+.tag{
+display:inline-block;
+padding:12px 24px;
+border-radius:50px;
+border:1px solid rgba(255,0,0,0.2);
+background:rgba(255,0,0,0.05);
+font-size:13px;
+letter-spacing:4px;
+margin-bottom:30px;
+color:#ff9494;
+}
+
+.hero h1{
+font-family:'Anton',sans-serif;
+font-size:110px;
+line-height:105px;
+letter-spacing:3px;
+margin-bottom:25px;
+text-transform:uppercase;
+}
+
+.hero h1 span{
+color:#ff2b2b;
+text-shadow:
+0 0 20px rgba(255,0,0,0.8),
+0 0 40px rgba(255,0,0,0.4);
+}
+
+.hero p{
+font-size:18px;
+line-height:34px;
+color:#d4d4d4;
+margin-bottom:40px;
+}
+
+/* BOTÕES */
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:18px 38px;
+border-radius:14px;
+font-size:15px;
+font-weight:600;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn-primary{
+background:#ff1f1f;
+color:white;
+box-shadow:0 0 25px rgba(255,0,0,0.3);
+}
+
+.btn-primary:hover{
+transform:translateY(-5px);
+background:#ff3a3a;
+}
+
+.btn-secondary{
+border:2px solid #ff2b2b;
+color:white;
+}
+
+.btn-secondary:hover{
+background:#ff2b2b;
+transform:translateY(-5px);
+}
+
+/* SEÇÃO */
+
+.section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:55px;
+margin-bottom:60px;
+}
+
+.title span{
+color:#ff2b2b;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.03);
+border:1px solid rgba(255,0,0,0.1);
+padding:35px;
+border-radius:25px;
+transition:0.3s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#ff2b2b;
+box-shadow:0 0 25px rgba(255,0,0,0.2);
+}
+
+.card h3{
+font-size:28px;
+margin-bottom:15px;
+color:#ff4b4b;
+}
+
+.card p{
+color:#d6d6d6;
+line-height:28px;
+}
+
+/* SOBRE A SALA */
+
+.about{
+max-width:1200px;
+margin:auto;
+background:rgba(255,255,255,0.03);
+border:1px solid rgba(255,0,0,0.1);
+padding:55px;
+border-radius:30px;
+text-align:center;
+}
+
+.about h2{
+font-size:60px;
+margin-bottom:25px;
+}
+
+.about h2 span{
+color:#ff2b2b;
+}
+
+.about p{
+font-size:18px;
+line-height:35px;
+color:#d4d4d4;
+}
+
+/* FOOTER */
+
+footer{
+padding:40px;
+text-align:center;
+border-top:1px solid rgba(255,0,0,0.1);
+margin-top:60px;
+color:#999;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:70px;
+line-height:75px;
+}
+
+nav{
+display:none;
+}
+
+.title{
+font-size:40px;
+}
+
+.about h2{
+font-size:45px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+6°<span>A</span>
+</div>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Professores</a>
+<a href="#">Turma</a>
+<a href="#">Escola</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="tag">
+TURMA 6°A
+</div>
+
+<h1>
+SALA <span>6°A</span>
+</h1>
+
+<p>
+A turma 6°A possui 35 alunos e é conhecida pela união,
+pela amizade e pelos momentos marcantes dentro da escola.
+Uma sala cheia de personalidade e resenha todo dia.
+</p>
+
+<div class="buttons">
+
+<a href="#" class="btn btn-primary">
+VER PROFESSORES
+</a>
+
+<a href="#" class="btn btn-secondary">
+VER TURMA
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">
+PROFESSORES <span>6°A</span>
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Higor</h3>
+<p>
+Professor de Geografia da turma 6°A.
+</p>
+</div>
+
+<div class="card">
+<h3>Larissa</h3>
+<p>
+Professora de Ciências da turma 6°A.
+</p>
+</div>
+
+<div class="card">
+<h3>Chico</h3>
+<p>
+Professor de Filosofia da turma 6°A.
+</p>
+</div>
+
+<div class="card">
+<h3>Eduardo</h3>
+<p>
+Professor de Português e Redação da turma 6°A.
+</p>
+</div>
+
+<div class="card">
+<h3>Wellington</h3>
+<p>
+Professor de Matemática da turma 6°A.
+</p>
+</div>
+
+<div class="card">
+<h3>Rodrigo</h3>
+<p>
+Professor de Interpretação de Texto da turma 6°A.
+</p>
+</div>
+
+<div class="card">
+<h3>Wanessa</h3>
+<p>
+Professora de Artes da turma 6°A.
+</p>
+</div>
+
+<div class="card">
+<h3>Eliane</h3>
+<p>
+Professora de História da turma 6°A.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="about">
+
+<h2>
+SOBRE O <span>6°A</span>
+</h2>
+
+<p>
+O 6°A é uma turma formada por 35 alunos,
+cada um com seu jeito único. A sala é conhecida
+pelas amizades, pelas conversas, pelas risadas
+e pelos momentos que ficam marcados dentro da escola.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 • SALA 6°A
+</footer>
+
+</body>
+</html>
